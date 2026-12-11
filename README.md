@@ -99,8 +99,20 @@ java -cp out Week1Tests
 
 ## Help Sources
 
-- DATSTAL class lecture notes and textbook materials on arrays, queues,
-  insertion sort, adjacency list graphs, BFS, and Dijkstra's algorithm.
-- Official Java SE documentation for `Scanner` and `FileNotFoundException`.
-- De La Salle University Manila campus layout map and Google Maps /
-  OpenStreetMap GPS coordinates for exact building-to-building distances.
+- **Course notes and textbook:** DATSTAL lecture slides and Cormen et al.
+  (*Introduction to Algorithms*) for growable arrays, circular queues,
+  insertion sort, linear search, adjacency lists, BFS, and Dijkstra's
+  algorithm.
+- **Java SE API documentation (Oracle):** Official docs for
+  `java.util.Scanner`, `java.io.File`, `java.io.FileNotFoundException`,
+  `String` (`trim`, `split`, `compareToIgnoreCase`), and `Integer.parseInt`
+  (https://docs.oracle.com/en/java/javase/21/docs/api/).
+- **Campus map layout:** Official De La Salle University (DLSU) Manila Campus
+  Layout Map for building order, Taft Avenue gates, Calle Agno / Fidel Reyes
+  corridor, and Private Property boundaries.
+- **GPS coordinates and distance math:** OpenStreetMap
+  (https://www.openstreetmap.org) and Google Maps (https://maps.google.com)
+  for DLSU building centroids and gate coordinates, using the Haversine
+  great-circle formula to compute whole-meter road weights.
+- **Git & GitHub documentation:** Branching, pull request workflow, and
+  `Co-authored-by` commit trailers (https://docs.github.com).
