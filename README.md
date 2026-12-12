@@ -42,7 +42,7 @@ data/
 Requires Java (JDK):
 
 ```bash
-javac -d out src/*.java
+javac -d out src\*.java
 java -cp out Main
 ```
 
